@@ -1,0 +1,76 @@
+import random
+
+# Expanded travel-related word categories
+base_words = [
+    # Destinations and Landscapes
+    "beach", "mountain", "city", "forest", "desert", "island", "lake", "river", "valley", "hill",
+    "plateau", "canyon", "volcano", "glacier", "jungle", "savanna", "tundra", "wetland", "coast", "peninsula",
+    "archipelago", "bay", "cliff", "ridge", "prairie", "oasis", "cave", "waterfall", "gorge", "dune",
+    "fjord", "lagoon", "marsh", "meadow", "peak", "plain", "reef", "swamp", "terrace", "vineyard",
+
+    # Accommodations
+    "hotel", "resort", "hostel", "inn", "lodge", "villa", "cabin", "guesthouse", "motel", "camp",
+    "bungalow", "chalet", "apartment", "condo", "tent", "yurt", "caravan", "homestay", "farmstay", "retreat",
+    "boutique", "spa", "suite", "dorm", "pension", "lighthouse", "treehouse", "igloo", "capsule", "rv",
+
+    # Transportation
+    "flight", "train", "bus", "car", "boat", "ferry", "cruise", "taxi", "bike", "walk",
+    "plane", "helicopter", "subway", "tram", "scooter", "motorcycle", "kayak", "canoe", "jet", "shuttle",
+    "van", "rickshaw", "trolley", "sled", "snowmobile", "yacht", "catamaran", "hovercraft", "cablecar", "funicular",
+
+    # Activities
+    "explore", "visit", "relax", "tour", "hike", "swim", "ski", "shop", "eat", "photograph",
+    "climb", "dive", "surf", "fish", "sail", "bike", "run", "camp", "dance", "cook",
+    "sightsee", "trek", "paddle", "raft", "snorkel", "skate", "ride", "hunt", "paint", "meditate",
+    "stargaze", "birdwatch", "yoga", "golf", "paraglide", "bungee", "zip-line", "cave", "safari", "festival",
+
+    # Weather and Nature
+    "sun", "snow", "rain", "wind", "cloud", "fog", "heat", "cold", "storm", "breeze",
+    "thunder", "lightning", "hail", "mist", "dew", "frost", "blizzard", "hurricane", "tornado", "drought",
+    "sunrise", "sunset", "moon", "stars", "sky", "horizon", "wave", "tide", "current", "sand",
+    "rock", "stone", "tree", "flower", "grass", "bush", "vine", "coral", "shell", "soil",
+
+    # Travel Gear
+    "passport", "visa", "ticket", "luggage", "backpack", "suitcase", "map", "guide", "camera", "money",
+    "wallet", "phone", "charger", "adapter", "hat", "sunglasses", "umbrella", "jacket", "shoes", "boots",
+    "towel", "blanket", "pillow", "compass", "flashlight", "binoculars", "journal", "pen", "book", "lock",
+    "mask", "sunscreen", "repellent", "waterbottle", "snacks", "firstaid", "rope", "knife", "watch", "gps",
+
+    # Costs and Economics
+    "cheap", "expensive", "budget", "luxury", "affordable", "cost", "price", "deal", "discount", "rate",
+    "fare", "fee", "tax", "tip", "value", "bargain", "sale", "package", "refund", "deposit",
+    "currency", "exchange", "cash", "card", "payment", "voucher", "coupon", "savings", "expense", "bill",
+
+    # Time and Seasons
+    "day", "night", "week", "month", "season", "summer", "winter", "spring", "fall", "holiday",
+    "morning", "afternoon", "evening", "dawn", "dusk", "weekend", "year", "festival", "event", "vacation",
+    "january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+    "november", "december", "weekday", "rush", "offseason", "peak", "longterm", "shorttrip", "break", "getaway",
+
+    # Adjectives and Descriptors
+    "beautiful", "scenic", "historic", "modern", "remote", "bustling", "quiet", "peaceful", "vibrant", "exotic",
+    "wild", "urban", "rural", "cozy", "spacious", "crowded", "luxurious", "simple", "authentic", "adventurous",
+    "relaxing", "thrilling", "cultural", "natural", "unique", "famous", "hidden", "popular", "pristine", "serene",
+
+    # Food and Culture
+    "food", "cuisine", "meal", "dinner", "lunch", "breakfast", "snack", "drink", "coffee", "tea",
+    "wine", "beer", "market", "restaurant", "cafe", "bar", "streetfood", "dessert", "spice", "local",
+    "tradition", "dance", "music", "art", "museum", "gallery", "temple", "church", "mosque", "ruins",
+    "festival", "ceremony", "custom", "language", "history", "heritage", "story", "legend", "craft", "souvenir"
+]
+
+# Create a set for uniqueness
+words = set(base_words)
+
+# Add variations with numbers to reach 10,000
+while len(words) < 10000:
+    base = random.choice(base_words)
+    variation = f"{base}{random.randint(1, 999)}"  # Increased range for more uniqueness
+    words.add(variation)
+
+# Write exactly 10,000 unique words to file
+with open("travel_words.txt", "w") as f:
+    for word in list(words)[:10000]:  # Ensure exactly 10,000
+        f.write(word + "\n")
+
+print("Generated travel_words.txt with 10,000 words.")

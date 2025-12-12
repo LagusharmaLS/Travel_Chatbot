@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Lanka Travel Chatbot</title>
+    <!-- Add favicon (logo in the browser tab) -->
+    <link rel="icon" type="image/png" href="/static/chatlogo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="light">
+    <div class="app-container">
+        <aside id="sidebar" class="sidebar hidden">
+            <div class="sidebar-header">
+                <button id="new-chat-btn" class="new-chat-btn"><i class="fas fa-plus"></i> New Chat</button>
+            </div>
+            <div class="history-container" id="history-container">
+                <div class="history-section">
+                    <h3>Today</h3>
+                    <div id="history-today"></div>
+                </div>
+                <div class="history-section">
+                    <h3>Yesterday</h3>
+                    <div id="history-yesterday"></div>
+                </div>
+                <div class="history-section">
+                    <h3>Previous 7 Days</h3>
+                    <div id="history-previous"></div>
+                </div>
+            </div>
+            <div class="sidebar-footer">
+                <div class="profile-display">
+                    <img id="profile-img" src="https://via.placeholder.com/40" alt="Profile">
+                    <span id="profile-name-display">Guest</span>
+                </div>
+                <button id="profile-btn" style="display: none;">Profile</button>
+                <button id="logout-btn" style="display: none;">Logout</button>
+                <button id="login-btn">Login</button>
+                <button id="signup-btn">Signup</button>
+            </div>
+        </aside>
+        <main class="main-content">
+            <header class="main-header">
+                <button id="toggle-sidebar-btn" class="toggle-sidebar-btn"><i class="fas fa-bars"></i></button>
+                <!-- Add logo image before the title -->
+                <img src="/static/chatlogo.png" class="header-logo" alt="Chatbot Logo">
+                <h1>Sri Lanka Travel Chatbot</h1>
+                <button id="theme-btn" class="theme-btn"><i class="fas fa-adjust"></i></button>
+            </header>
+            <section id="chat-body" class="chat-body"></section>
+            <footer class="chat-footer">
+                <textarea id="chat-input" placeholder="Type your message..."></textarea>
+                <div class="chat-controls">
+                    <input type="file" id="file-upload" accept="image/*,audio/*,.pdf,.doc,.docx" style="display: none;">
+                    <button id="upload-btn" class="chat-btn"><i class="fas fa-paperclip"></i></button>
+                    <button id="send-btn" class="chat-btn"><i class="fas fa-paper-plane"></i></button>
+                    <button id="voice-btn" class="chat-btn"><i class="fas fa-microphone"></i></button>
+                    <button id="download-btn" class="chat-btn"><i class="fas fa-download"></i></button>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Popups -->
+    <div id="auth-popup" class="popup">
+        <div class="popup-content">
+            <span id="close-auth-popup-btn" class="close-btn">×</span>
+            <h2 id="popup-title">Login</h2>
+            <input type="text" id="auth-username" placeholder="Username">
+            <input type="email" id="auth-email" placeholder="Email">
+            <input type="password" id="auth-password" placeholder="Password">
+            <button id="auth-submit-btn">Submit</button>
+            <div class="social-auth">
+                <button id="apple-auth-btn"><i class="fab fa-apple"></i> Apple</button>
+                <button id="google-auth-btn"><i class="fab fa-google"></i> Google</button>
+                <button id="github-auth-btn"><i class="fab fa-github"></i> GitHub</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="profile-popup" class="popup">
+        <div class="popup-content">
+            <span id="close-profile-popup-btn" class="close-btn">×</span>
+            <h2>Profile</h2>
+            <input type="file" id="profile-picture" accept="image/*">
+            <input type="text" id="profile-name" placeholder="Name">
+            <input type="email" id="profile-email" placeholder="Email">
+            <button id="profile-save-btn">Save</button>
+        </div>
+    </div>
+
+    <div id="theme-popup" class="popup">
+        <div class="popup-content">
+            <span id="close-theme-popup-btn" class="close-btn">×</span>
+            <h2>Choose Theme</h2>
+            <button id="theme-light-btn">Light</button>
+            <button id="theme-dark-btn">Dark</button>
+            <button id="theme-sri-lanka-btn">Sri Lanka</button>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

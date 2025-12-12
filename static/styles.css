@@ -1,0 +1,796 @@
+:root {
+    --primary-color: #2ECC71;    /* Vibrant emerald green inspired by Sri Lanka's lush landscapes */
+    --secondary-color: #3498DB;  /* Sapphire blue for a coastal vibe */
+    --accent-color: #F1C40F;     /* Warm gold for a touch of elegance */
+    --background-color: #F8FAFC; /* Soft off-white for a clean canvas */
+    --text-color: #1E293B;       /* Deep slate for high readability */
+    --sidebar-bg: #FFFFFF;       /* Crisp white sidebar */
+    --chat-bg: #F1F5F9;          /* Subtle gray chat background */
+    --input-bg: #FFFFFF;         /* Clean white input */
+    --border-color: #E2E8F0;     /* Soft gray borders for a modern look */
+    --shadow-color: rgba(0, 0, 0, 0.08); /* Subtle shadow for depth */
+    --glass-bg: rgba(255, 255, 255, 0.7); /* Glassmorphism background */
+    --glass-blur: blur(10px);    /* Blur for glassmorphism effect */
+    --gradient-border: linear-gradient(45deg, var(--primary-color), var(--secondary-color), var(--accent-color)); /* Gradient for popup border */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark {
+    --primary-color: #27AE60;    /* Darker emerald for dark mode */
+    --secondary-color: #2980B9;  /* Deeper blue for dark mode */
+    --accent-color: #F39C12;     /* Muted gold for dark mode */
+    --background-color: #1E293B; /* Dark slate background */
+    --text-color: #F1F5F9;       /* Light gray text */
+    --sidebar-bg: #2D3748;       /* Darker sidebar */
+    --chat-bg: #334155;          /* Dark chat area */
+    --input-bg: #4B5563;         /* Dark input background */
+    --border-color: #4B5563;     /* Darker borders */
+    --shadow-color: rgba(255, 255, 255, 0.1); /* Light shadow for dark mode */
+    --glass-bg: rgba(45, 55, 72, 0.7); /* Dark glassmorphism background */
+    --gradient-border: linear-gradient(45deg, var(--primary-color), var(--secondary-color), var(--accent-color));
+}
+
+body.sri-lanka {
+    --primary-color: #2ECC71;    /* Keep vibrant green */
+    --secondary-color: #3498DB;  /* Keep coastal blue */
+    --accent-color: #F1C40F;     /* Keep warm gold */
+    --background-color: #E6FFFA; /* Pale teal inspired by Sri Lankan beaches */
+    --text-color: #064E3B;       /* Deep teal text */
+    --sidebar-bg: #F0FDF4;       /* Light green sidebar */
+    --chat-bg: #F0FDF4;          /* Matching chat area */
+    --input-bg: #F0FDF4;         /* Matching input */
+    --border-color: #A7F3D0;     /* Soft green borders */
+    --shadow-color: rgba(0, 0, 0, 0.05); /* Subtle shadow */
+    --glass-bg: rgba(240, 253, 244, 0.7); /* Light green glassmorphism */
+    --gradient-border: linear-gradient(45deg, var(--primary-color), var(--secondary-color), var(--accent-color));
+}
+
+.app-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--background-color);
+    overflow: hidden;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 100vh;
+    background-color: var(--sidebar-bg);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border-right: 1px solid var(--border-color);
+    box-shadow: 4px 0 20px var(--shadow-color);
+    z-index: 10;
+}
+
+.sidebar.hidden {
+    transform: translateX(-100%);
+}
+
+.sidebar.visible {
+    transform: translateX(0);
+}
+
+.sidebar-header {
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.new-chat-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.new-chat-btn:hover {
+    background-color: #27AE60;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.history-container {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.history-section {
+    margin-bottom: 20px;
+}
+
+.history-section h3 {
+    margin: 0 0 12px;
+    font-size: 15px;
+    color: var(--text-color);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.history-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    background-color: var(--input-bg);
+    border-radius: 8px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.history-item:hover {
+    background-color: #E2E8F0;
+    transform: translateX(4px);
+    box-shadow: 0 2px 8px var(--shadow-color);
+}
+
+body.dark .history-item:hover {
+    background-color: #4B5563;
+}
+
+body.sri-lanka .history-item:hover {
+    background-color: #A7F3D0;
+}
+
+.history-content {
+    flex-grow: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.history-actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-color);
+    font-size: 14px;
+    padding: 0 8px;
+    transition: color 0.3s ease;
+}
+
+.history-actions button:hover {
+    color: var(--primary-color);
+}
+
+.sidebar-footer {
+    padding: 20px;
+    border-top: 1px solid var(--border-color);
+    background-color: var(--sidebar-bg);
+}
+
+.profile-display {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    gap: 12px;
+}
+
+.profile-display img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-color);
+    transition: transform 0.3s ease;
+}
+
+.profile-display img:hover {
+    transform: scale(1.1);
+}
+
+.profile-display span {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.sidebar-footer button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 8px;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.sidebar-footer button:hover {
+    background-color: #27AE60;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--chat-bg);
+    transition: margin-left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sidebar.visible ~ .main-content {
+    margin-left: 300px;
+}
+
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    background-color: var(--sidebar-bg);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 2px 12px var(--shadow-color);
+}
+
+.toggle-sidebar-btn, .theme-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--text-color);
+    padding: 8px;
+    border-radius: 50%;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.toggle-sidebar-btn:hover, .theme-btn:hover {
+    background-color: var(--border-color);
+    color: var(--primary-color);
+    transform: rotate(15deg);
+}
+
+.header-logo {
+    height: 50px;
+    width: auto;
+    margin-left: 12px;
+    margin-right: 12px;
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+}
+
+.header-logo:hover {
+    transform: scale(1.05);
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 22px;
+    color: var(--text-color);
+    font-weight: 700;
+    text-align: center;
+    flex-grow: 1;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.chat-body {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.welcome-message {
+    text-align: center;
+    color: var(--text-color);
+    padding: 16px;
+    background-color: var(--input-bg);
+    border-radius: 8px;
+    font-size: 15px;
+    margin-bottom: 16px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 8px var(--shadow-color);
+}
+
+.message {
+    display: flex;
+    margin-bottom: 16px;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.message.user {
+    justify-content: flex-end;
+}
+
+.message.bot {
+    justify-content: flex-start;
+}
+
+.message-content {
+    max-width: 75%;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 14px;
+    line-height: 1.6;
+    box-shadow: 0 3px 10px var(--shadow-color);
+    position: relative;
+    transition: transform 0.2s ease;
+}
+
+.message-content:hover {
+    transform: translateY(-2px);
+}
+
+.message.bot .message-content {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.message-content img, .message-content audio {
+    max-width: 100%;
+    border-radius: 8px;
+    display: block;
+    margin-top: 8px;
+}
+
+.message-content a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.message-content a:hover {
+    text-decoration: underline;
+}
+
+.typing-indicator span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--text-color);
+    border-radius: 50%;
+    margin: 0 4px;
+    animation: bounce 0.6s infinite alternate;
+}
+
+.typing-indicator span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-8px); }
+}
+
+.chat-footer {
+    padding: 16px 24px;
+    background-color: var(--sidebar-bg);
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 -2px 12px var(--shadow-color);
+}
+
+#chat-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    resize: none;
+    background-color: var(--input-bg);
+    color: var(--text-color);
+    font-size: 14px;
+    min-height: 48px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#chat-input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 8px rgba(46, 204, 113, 0.3);
+    outline: none;
+}
+
+.chat-controls {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+.chat-btn {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--border-color);
+    font-size: 18px;
+    cursor: pointer;
+    color: var(--text-color);
+    padding: 8px;
+    border-radius: 50%;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.chat-btn:hover {
+    background-color: var(--primary-color);
+    color: white;
+    transform: scale(1.15);
+}
+
+#voice-btn.recording {
+    background-color: var(--accent-color);
+    color: white;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup.active {
+    display: flex;
+}
+
+.popup-content {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    padding: 24px;
+    border-radius: 12px;
+    width: 380px;
+    max-width: 90%;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 8px 24px var(--shadow-color);
+    border: 1px solid var(--border-color);
+    animation: popupFadeIn 0.4s ease;
+}
+
+#theme-popup .popup-content {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    padding: 32px;
+    border-radius: 16px;
+    width: 400px;
+    max-width: 95%;
+    box-shadow: 0 12px 32px var(--shadow-color);
+    position: relative;
+    overflow: hidden;
+    border: none;
+    /* Gradient border effect using pseudo-element */
+    background-clip: padding-box;
+}
+
+#theme-popup .popup-content::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: var(--gradient-border);
+    z-index: -1;
+    border-radius: 16px;
+}
+
+#theme-popup .popup-content::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(to right, transparent, var(--accent-color), transparent);
+    opacity: 0.5;
+}
+
+@keyframes popupFadeIn {
+    from { opacity: 0; transform: scale(0.9) rotate(2deg); }
+    to { opacity: 1; transform: scale(1) rotate(0); }
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--text-color);
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.close-btn:hover {
+    color: var(--primary-color);
+    transform: rotate(180deg);
+}
+
+.popup-content h2 {
+    margin: 0 0 20px;
+    color: var(--text-color);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+#theme-popup .popup-content h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-color);
+    position: relative;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+
+#theme-popup .popup-content h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--gradient-border);
+    border-radius: 2px;
+}
+
+.popup-content input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--input-bg);
+    color: var(--text-color);
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.popup-content input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 8px rgba(46, 204, 113, 0.3);
+    outline: none;
+}
+
+.popup-content button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.popup-content button:hover {
+    background-color: #27AE60;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+#theme-popup .popup-content button {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+#theme-popup .popup-content button:hover {
+    background-color: var(--primary-color);
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px var(--shadow-color);
+}
+
+#theme-light-btn::before {
+    content: '☀️';
+    margin-right: 8px;
+}
+
+#theme-dark-btn::before {
+    content: '🌙';
+    margin-right: 8px;
+}
+
+#theme-sri-lanka-btn::before {
+    content: '🌴';
+    margin-right: 8px;
+}
+
+#theme-popup .theme-buttons {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    justify-items: center;
+}
+
+.social-auth {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.social-auth button {
+    flex: 1;
+    padding: 10px;
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.social-auth button:hover {
+    background-color: var(--secondary-color);
+    color: white;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: 100%;
+        z-index: 10;
+        padding: 0;
+    }
+
+    .sidebar.visible ~ .main-content {
+        margin-left: 0;
+    }
+
+    .sidebar-header, .history-container, .sidebar-footer {
+        padding: 16px;
+    }
+
+    .history-container {
+        max-height: 60vh;
+    }
+
+    .main-header {
+        padding: 12px 16px;
+    }
+
+    .chat-body {
+        padding: 16px;
+    }
+
+    .chat-footer {
+        padding: 12px 16px;
+    }
+
+    .header-logo {
+        height: 40px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+
+    .main-header h1 {
+        font-size: 20px;
+    }
+
+    #theme-popup .popup-content {
+        width: 340px;
+        padding: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-header h1 {
+        font-size: 18px;
+        letter-spacing: 0.8px;
+    }
+
+    .new-chat-btn {
+        font-size: 14px;
+    }
+
+    .history-item {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .sidebar-footer button {
+        font-size: 13px;
+    }
+
+    #chat-input {
+        font-size: 13px;
+    }
+
+    .chat-btn {
+        font-size: 16px;
+    }
+
+    #theme-popup .popup-content {
+        width: 300px;
+        padding: 20px;
+    }
+
+    #theme-popup .popup-content h2 {
+        font-size: 20px;
+    }
+
+    #theme-popup .popup-content button {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .header-logo {
+        height: 32px;
+        margin-left: 6px;
+        margin-right: 6px;
+    }
+}

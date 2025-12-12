@@ -1,0 +1,180 @@
+{
+    "categories": {
+        "place": [
+            "sri lanka", "sigiriya", "kandy", "yala", "galle", "ella", "anuradhapura", "dambulla", 
+            "nuwara eliya", "horton plains", "kandy lake", "mirissa", "polonnaruwa", "colombo"
+        ],
+        "tip": [
+            "sri lanka", "sigiriya", "kandy", "yala", "galle", "ella", "anuradhapura", "dambulla", 
+            "nuwara eliya", "horton plains", "kandy lake", "travel tips", "tips"
+        ],
+        "hotel": [
+            "ritz-carlton", "four seasons", "shangri-la", "st. regis", "raffles", "mandarin oriental", 
+            "belmond", "grand hyatt", "banyan tree", "intercontinental", "rosewood", 
+            "sigiriya village hotel", "earl’s regency hotel", "grand hotel nuwara eliya", 
+            "mirissa hills hotel", "amangalla resort galle", "cinnamon wild yala", 
+            "cinnamon grand colombo", "hotel sudu araliya"
+        ],
+        "cost": [
+            "sri lanka", "sigiriya", "kandy", "nuwara eliya", "mirissa", "galle", "yala", "colombo", 
+            "polonnaruwa", "cost", "price", "budget"
+        ],
+        "travel": [
+            "sri lanka", "travel"
+        ],
+        "quiz": [
+            "quiz", "question", "sri lanka quiz", "travel quiz"
+        ]
+    },
+    "common_replies": {
+        "hello": "Hello! Ready to explore the wonders of Sri Lanka?",
+        "hi": "Hi there! Thinking of a trip to Sri Lanka?",
+        "good morning": "Good morning! How about starting your day with some Sri Lankan travel inspiration?",
+        "hey": "Hey! Need help planning a Sri Lankan adventure?",
+        "greetings": "Greetings! Let’s dive into Sri Lanka’s beauty together.",
+        "welcome": "Welcome! Sri Lanka’s treasures await you.",
+        "good evening": "Good evening! Time to dream about Sri Lanka’s stunning landscapes?",
+        "howdy": "Howdy! What’s your next stop in Sri Lanka?",
+        "thanks": "Thanks for your patience. Let’s make your Sri Lankan trip amazing!"
+    },
+    "reply_templates": {
+        "place": [
+            "Ever thought about Sri Lanka? A gem of history, culture, and natural splendor!",
+            "Ready to climb Sigiriya Rock Fortress? This ancient marvel dazzles with frescoes and jaw-dropping views from its summit! <a href='https://whc.unesco.org/en/list/202/' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Sigiriya_Rock%2C_Sri_Lanka.jpg/800px-Sigiriya_Rock%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Sigiriya,+Sri+Lanka' target='_blank'>Map</a>",
+            "Have you seen the Temple of the Sacred Tooth Relic in Kandy? It’s a sacred gem where Buddha’s tooth relic shines amid stunning architecture. <a href='https://www.lonelyplanet.com/sri-lanka/kandy/attractions/temple-of-the-sacred-tooth-relic/a/poi-sig/406135/356805' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Sri_Dalada_Maligawa_%28Temple_of_the_Sacred_Tooth_Relic%29%2C_Kandy%2C_Sri_Lanka.jpg/800px-Sri_Dalada_Maligawa_%28Temple_of_the_Sacred_Tooth_Relic%29%2C_Kandy%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Temple+of+the+Sacred+Tooth+Relic,+Kandy,+Sri+Lanka' target='_blank'>Map</a>",
+            "Fancy a safari in Yala National Park? Spot leopards, elephants, and more in this wildlife haven—nature at its wildest! <a href='http://www.srilankatourism.org/yala-national-park' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Leopard_in_Yala_National_Park.jpg/800px-Leopard_in_Yala_National_Park.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Yala+National+Park,+Sri+Lanka' target='_blank'>Map</a>",
+            "Ever explored Galle Fort? Wander through colonial streets and soak in ocean vistas at this historic coastal treasure. <a href='https://whc.unesco.org/en/list/451/' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Galle_Fort%2C_Sri_Lanka.jpg/800px-Galle_Fort%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Galle+Fort,+Galle,+Sri+Lanka' target='_blank'>Map</a>",
+            "How does Ella sound? This hill country gem offers epic train rides and hikes with views that’ll take your breath away! <a href='https://www.lonelyplanet.com/sri-lanka/ella' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Ella_Rock%2C_Sri_Lanka.jpg/800px-Ella_Rock%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Ella,+Sri+Lanka' target='_blank'>Map</a>",
+            "Curious about Anuradhapura? Step back in time at this ancient capital, where stupas and ruins whisper tales of Sri Lanka’s past. <a href='https://www.lonelyplanet.com/sri-lanka/anuradhapura' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Ruwanwelisaya%2C_Anuradhapura%2C_Sri_Lanka.jpg/800px-Ruwanwelisaya%2C_Anuradhapura%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Anuradhapura,+Sri+Lanka' target='_blank'>Map</a>",
+            "How about Dambulla Cave Temple? Discover five caves filled with vibrant Buddhist art—it’s a hidden masterpiece! <a href='http://www.srilankatourism.org/dambulla-cave-temple' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Dambulla_Cave_Temple%2C_Sri_Lanka.jpg/800px-Dambulla_Cave_Temple%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Dambulla+Cave+Temple,+Sri+Lanka' target='_blank'>Map</a>",
+            "Dreaming of Nuwara Eliya? Escape to this cool hill retreat with tea plantations and colonial charm galore! <a href='https://www.lonelyplanet.com/sri-lanka/nuwara-eliya' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Nuwara_Eliya_Tea_Plantation%2C_Sri_Lanka.jpg/800px-Nuwara_Eliya_Tea_Plantation%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Nuwara+Eliya,+Sri+Lanka' target='_blank'>Map</a>",
+            "Ready for Horton Plains National Park? Hike through misty forests to World’s End for a view that’s pure magic! <a href='http://www.srilankatourism.org/horton-plains-national-park' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/World%27s_End%2C_Horton_Plains%2C_Sri_Lanka.jpg/800px-World%27s_End%2C_Horton_Plains%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Horton+Plains+National+Park,+Sri+Lanka' target='_blank'>Map</a>",
+            "Fancy a stroll by Kandy Lake? This serene spot in Kandy is perfect for a peaceful walk with stunning views! <a href='https://www.lonelyplanet.com/sri-lanka/kandy/attractions/kandy-lake/a/poi-sig/406137/356805' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Kandy_Lake%2C_Sri_Lanka.jpg/800px-Kandy_Lake%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Kandy+Lake,+Kandy,+Sri+Lanka' target='_blank'>Map</a>",
+            "Mirissa is calling! Famous for its white sand beaches and whale watching, it’s a coastal paradise. <a href='https://www.lonelyplanet.com/sri-lanka/mirissa' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Mirissa_Beach%2C_Sri_Lanka.jpg/800px-Mirissa_Beach%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Mirissa,+Sri+Lanka' target='_blank'>Map</a>",
+            "Polonnaruwa awaits! Explore ancient royal ruins and archaeological wonders in this historic city. <a href='https://whc.unesco.org/en/list/201/' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Gal_Vihara%2C_Polonnaruwa%2C_Sri_Lanka.jpg/800px-Gal_Vihara%2C_Polonnaruwa%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Polonnaruwa,+Sri+Lanka' target='_blank'>Map</a>",
+            "Colombo, the bustling capital, blends history and modernity with forts, temples, and vibrant markets! <a href='https://www.lonelyplanet.com/sri-lanka/colombo' target='_blank'>More Info</a> | <a href='https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Colombo_Skyline%2C_Sri_Lanka.jpg/800px-Colombo_Skyline%2C_Sri_Lanka.jpg' target='_blank'>Image</a> | <a href='https://maps.google.com/?q=Colombo,+Sri+Lanka' target='_blank'>Map</a>"
+        ],
+        "tip": [
+            "Heading to Sri Lanka? Grab your ETA online first—it’s quick and saves headaches at the border!",
+            "At sacred spots like the Temple of the Sacred Tooth, cover up—shoulders and knees are a sign of respect.",
+            "Explore Sri Lanka by bus or train—cheap, scenic, and oh-so-easy to hop around!",
+            "Pack insect repellent and a water bottle for Sri Lanka’s rural gems—stay comfy and hydrated!",
+            "Swap cash to Sri Lankan Rupees (LKR) at the airport—small bills are gold in local markets!",
+            "Stay savvy in Sri Lanka—keep an eye on local news and steer clear of crowded protests.",
+            "For Sigiriya, start early—beat the heat and crowds for the best climb!",
+            "In Kandy, visit the Temple during a ceremony—drums and chants make it unforgettable.",
+            "At Yala, book a dawn safari—wildlife’s most active when the sun rises!",
+            "Wander Galle Fort at sunset—the ocean views are pure magic.",
+            "Hike Ella Rock in the morning—cooler temps and stunning sunrise vibes!",
+            "In Anuradhapura, rent a bike—cruising ancient ruins is the way to go.",
+            "Visit Dambulla Caves early—fewer tourists, more peace to soak in the art.",
+            "In Nuwara Eliya, sip fresh tea at a plantation—it’s the real deal!",
+            "For Horton Plains, wear sturdy shoes—World’s End is worth the trek!",
+            "Stroll Kandy Lake in the evening—cool breezes and golden light are perfect.",
+            "Best Time to Visit: The west and south coasts shine from December to March; the cultural triangle (Sigiriya, Polonnaruwa) from May to September.",
+            "Travel Insurance: Get coverage for health, accidents, and lost baggage before your trip.",
+            "Currency: Use Sri Lankan Rupees (LKR). Carry cash for rural areas.",
+            "Language: Sinhala and Tamil are official, but English works in tourist spots.",
+            "Dress Modestly: Cover shoulders and knees at religious sites.",
+            "Local Transport: Tuk-tuks or buses are great for short trips—agree on prices first!",
+            "Safety Tips: Watch your belongings in crowded areas.",
+            "Water: Stick to bottled water—tap water isn’t always safe.",
+            "Respect Local Culture: Greet with a smile and a gentle handshake.",
+            "Avoid Plastic: Sri Lanka bans single-use plastics, so bring reusable bottles and bags."
+        ],
+        "hotel": [
+            "Stay at the Ritz-Carlton in Colombo—a luxurious retreat with stunning city views.",
+            "Book the Four Seasons in Sri Lanka for exceptional luxury and service.",
+            "Stay at Shangri-La Colombo—a serene escape with oceanfront charm.",
+            "Book the St. Regis for elegance and comfort in the heart of Sri Lanka.",
+            "Stay at Raffles for a blend of heritage and luxury in Colombo.",
+            "Book the Mandarin Oriental for elite luxury near Sri Lanka’s coast.",
+            "Stay at Belmond in Galle—a historic retreat with modern flair.",
+            "Book the Grand Hyatt in Colombo for a sophisticated stay.",
+            "Stay at Banyan Tree for eco-friendly luxury in Sri Lanka’s nature.",
+            "Book the Intercontinental in Colombo for international elegance.",
+            "Stay at Rosewood for a refined retreat in Sri Lanka’s capital.",
+            "Sigiriya Village Hotel offers a cozy stay near the Rock Fortress for Rs. 10,000/night.",
+            "Earl’s Regency Hotel in Kandy provides luxury near the Temple of the Tooth for Rs. 12,000/night.",
+            "Grand Hotel Nuwara Eliya is a colonial gem amidst tea plantations for Rs. 14,000/night.",
+            "Mirissa Hills Hotel offers beachside charm for Rs. 8,000/night.",
+            "Amangalla Resort Galle blends history and luxury for Rs. 20,000/night.",
+            "Cinnamon Wild Yala is perfect for safari lovers at Rs. 18,000/night.",
+            "Cinnamon Grand Colombo offers urban sophistication for Rs. 15,000/night.",
+            "Hotel Sudu Araliya in Polonnaruwa is a budget-friendly stay near ruins for Rs. 9,000/night."
+        ],
+        "cost": [
+            "For Sri Lanka, budget around Rs. 6,000/day. Breakdown: Accommodation (Rs. 2,500), Food (Rs. 1,500), Transport (Rs. 1,000), Sightseeing (Rs. 1,000).",
+            "Sigiriya: Hotel (Sigiriya Village Hotel, Rs. 10,000/night), Food (Local Cuisine, Rs. 500-1000/meal), Travel (Tuk Tuk, Rs. 500-2000), Highlights: UNESCO site, Rock Fortress. <a href='https://maps.google.com/?q=Sigiriya,+Sri+Lanka' target='_blank'>Map</a>",
+            "Kandy: Hotel (Earl’s Regency, Rs. 12,000/night), Food (Traditional Dishes, Rs. 800-1500/meal), Travel (Train, Rs. 300-1000), Highlights: Temple of the Tooth, Kandy Lake. <a href='https://maps.google.com/?q=Kandy,+Sri+Lanka' target='_blank'>Map</a>",
+            "Nuwara Eliya: Hotel (Grand Hotel, Rs. 14,000/night), Food (British-inspired, Rs. 600-1200/meal), Travel (Train, Rs. 350-1200), Highlights: Tea Plantations, Gregory Lake. <a href='https://maps.google.com/?q=Nuwara+Eliya,+Sri+Lanka' target='_blank'>Map</a>",
+            "Mirissa: Hotel (Mirissa Hills, Rs. 8,000/night), Food (Seafood, Rs. 1000-1800/meal), Travel (Taxi, Rs. 1000-2500), Highlights: Whale Watching, Beaches. <a href='https://maps.google.com/?q=Mirissa,+Sri+Lanka' target='_blank'>Map</a>",
+            "Galle: Hotel (Amangalla Resort, Rs. 20,000/night), Food (Fusion Cuisine, Rs. 1500-2500/meal), Travel (Bus, Rs. 500-1200), Highlights: Galle Fort, Dutch Architecture. <a href='https://maps.google.com/?q=Galle,+Sri+Lanka' target='_blank'>Map</a>",
+            "Yala: Hotel (Cinnamon Wild, Rs. 18,000/night), Food (Local Dishes, Rs. 800-1500/meal), Travel (Safari Jeep, Rs. 2000-5000), Highlights: Leopards, Elephants. <a href='https://maps.google.com/?q=Yala+National+Park,+Sri+Lanka' target='_blank'>Map</a>",
+            "Colombo: Hotel (Cinnamon Grand, Rs. 15,000/night), Food (International, Rs. 1000-2500/meal), Travel (Taxi, Rs. 500-1500), Highlights: Fort, Temples. <a href='https://maps.google.com/?q=Colombo,+Sri+Lanka' target='_blank'>Map</a>",
+            "Polonnaruwa: Hotel (Sudu Araliya, Rs. 9,000/night), Food (Rice and Curry, Rs. 500-1200/meal), Travel (Tuk Tuk, Rs. 500-1500), Highlights: Ancient City, Gal Vihara. <a href='https://maps.google.com/?q=Polonnaruwa,+Sri+Lanka' target='_blank'>Map</a>"
+        ],
+        "travel": [
+            "Plan a cultural adventure to Sri Lanka with ancient ruins, tea plantations, and beaches!"
+        ],
+        "quiz": [
+            "1. What is the capital city of Sri Lanka? **Answer:** Sri Jayawardenepura Kotte.",
+            "2. Which Sri Lankan city is famous for its ancient rock fortress, Sigiriya? **Answer:** Sigiriya.",
+            "3. What is the name of the world-famous beach in the South of Sri Lanka, known for surfing? **Answer:** Mirissa.",
+            "4. In which district is the famous Kandy Temple of the Tooth located? **Answer:** Kandy District.",
+            "5. Which river is the longest in Sri Lanka? **Answer:** Mahaweli River.",
+            "6. What UNESCO World Heritage site is known for its giant Buddha statue, the “Dambulla Cave Temple”? **Answer:** Dambulla.",
+            "7. What is Sri Lanka’s national flower? **Answer:** Water Lily (Nymphaea nouchali).",
+            "8. Which national park in Sri Lanka is famous for its wild elephants? **Answer:** Udawalawe National Park.",
+            "9. What is the highest mountain in Sri Lanka? **Answer:** Pidurutalagala (Mount Pedro).",
+            "10. Which Sri Lankan city is known as the “City of Light”? **Answer:** Anuradhapura.",
+            "11. What is Sri Lanka’s main export crop? **Answer:** Tea.",
+            "12. Which region of Sri Lanka is renowned for its tea plantations? **Answer:** Nuwara Eliya.",
+            "13. In which part of Sri Lanka would you find the famous Yala National Park? **Answer:** Southern Province.",
+            "14. What is the name of the white sand beach in Mirissa? **Answer:** Mirissa Beach.",
+            "15. Which ancient city of Sri Lanka is home to the royal ruins and archaeological sites, including Polonnaruwa? **Answer:** Polonnaruwa.",
+            "16. Name the famous garden in Colombo that is known for its wide variety of plants. **Answer:** Royal Botanical Gardens, Peradeniya (near Colombo).",
+            "17. Which Sri Lankan island is popular for snorkeling and diving? **Answer:** Pigeon Island.",
+            "18. What is the name of the railway journey that takes you from Kandy to Ella in Sri Lanka? **Answer:** Kandy-Ella Train.",
+            "19. Which beach is known for being the place where the annual whale watching festival is held? **Answer:** Mirissa.",
+            "20. What is the official name of Sri Lanka? **Answer:** Democratic Socialist Republic of Sri Lanka.",
+            "21. Which Sri Lankan city is known for its spice gardens and Ayurveda treatments? **Answer:** Matale.",
+            "22. In which Sri Lankan province is the famous Galle Fort located? **Answer:** Southern Province.",
+            "23. What is the name of the sacred tree that is considered the oldest living tree in the world? **Answer:** Sri Maha Bodhi.",
+            "24. Name the Sri Lankan city where you can visit the famous botanical gardens. **Answer:** Peradeniya (near Kandy).",
+            "25. Which is the most popular festival in Sri Lanka, held annually in Kandy? **Answer:** Esala Perahera.",
+            "26. What is the name of the Sri Lankan temple that houses one of the Buddha’s teeth? **Answer:** Temple of the Sacred Tooth Relic.",
+            "27. Name the Sri Lankan wildlife sanctuary that houses several rare bird species. **Answer:** Sinharaja Forest Reserve.",
+            "28. Which city is known for its religious significance to Buddhists and Hindus in Sri Lanka? **Answer:** Kataragama.",
+            "29. Which Sri Lankan province is famous for its cinnamon production? **Answer:** Southern Province.",
+            "30. What is the largest beach town on the south coast of Sri Lanka? **Answer:** Galle.",
+            "31. Which ancient rock fortification is a UNESCO World Heritage Site and was the capital of Sri Lanka for centuries? **Answer:** Sigiriya.",
+            "32. What is the name of the tea-producing region located in the central highlands of Sri Lanka? **Answer:** Nuwara Eliya.",
+            "33. Which Sri Lankan city is known for its Dutch colonial architecture and fortifications? **Answer:** Galle.",
+            "34. What is the primary language spoken by the majority of people in Sri Lanka? **Answer:** Sinhala.",
+            "35. Name a famous Sri Lankan lake near the city of Kandy. **Answer:** Kandy Lake.",
+            "36. In which Sri Lankan city is the famous Pettah market located? **Answer:** Colombo.",
+            "37. Name the Sri Lankan festival held in January, featuring cultural events and parades. **Answer:** Duruthu Perahera.",
+            "38. What is the name of the large national park located near Colombo, home to a variety of wildlife? **Answer:** Wilpattu National Park.",
+            "39. Which beach is popular for its clear waters and coral reefs, ideal for scuba diving? **Answer:** Hikkaduwa.",
+            "40. What is the name of the popular rock pool located in Sri Lanka, near the city of Colombo? **Answer:** Mount Lavinia Rock Pool.",
+            "41. Which national park is known for its stunning leopard population in Sri Lanka? **Answer:** Yala National Park.",
+            "42. Which Sri Lankan temple has historical importance due to its association with the Mahavamsa? **Answer:** Ruwanwelisaya.",
+            "43. What is the name of the Buddhist stupa located in Anuradhapura? **Answer:** Ruwanwelisaya.",
+            "44. Which island off the coast of Sri Lanka is known for its turtle conservation project? **Answer:** Kosgoda.",
+            "45. Which famous Sri Lankan monument was built by King Parakramabahu the Great? **Answer:** Parakrama Samudra.",
+            "46. What is the name of the small, charming town in the central highlands of Sri Lanka known for its cooler climate? **Answer:** Nuwara Eliya.",
+            "47. Which Sri Lankan city is known for being the gateway to the island’s famous hill stations? **Answer:** Hatton.",
+            "48. In which Sri Lankan region can you find the famous Sigiriya Lion Rock? **Answer:** Central Province.",
+            "49. What is the name of the large, deep lake in Nuwara Eliya, popular with tourists? **Answer:** Gregory Lake.",
+            "50. What is the capital city of Sri Lanka’s Western Province? **Answer:** Colombo."
+        ]
+    },
+    "replies": [
+        "Let’s plan an amazing Sri Lankan trip!",
+        "Sri Lanka is the best way to unwind!",
+        "Where in Sri Lanka are you dreaming of going?",
+        "I’ve got some great Sri Lankan travel ideas for you!",
+        "Exploring Sri Lanka is my specialty!"
+    ]
+}

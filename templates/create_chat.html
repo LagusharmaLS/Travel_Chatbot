@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Chat</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light">
+    <div class="container">
+        <div class="popup-content" style="margin: 20px auto;">
+            <h2>Create New Chat</h2>
+            <form id="create-chat-form" method="POST" action="/create-chat">
+                <div class="auth-form">
+                    <input type="text" id="chat-name" name="chat_name" placeholder="Chat Name" required>
+                    <button type="submit" class="sidebar-btn"><i class="fas fa-plus"></i> Create Chat</button>
+                </div>
+            </form>
+            <a href="/" class="sidebar-btn" style="display: block; text-align: center; margin-top: 10px;"><i class="fas fa-arrow-left"></i> Back to Chat</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('create-chat-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const chatName = document.getElementById('chat-name').value.trim();
+            if (!chatName) {
+                alert('Please enter a chat name.');
+                return;
+            }
+
+            try {
+                const response = await fetch('/create-chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: `chat_name=${encodeURIComponent(chatName)}`
+                });
+                if (response.ok) {
+                    alert('Chat created successfully!');
+                    window.location.href = '/';
+                } else {
+                    alert('Failed to create chat.');
+                }
+            } catch (error) {
+                console.error('Error creating chat:', error);
+                alert('An error occurred while creating the chat.');
+            }
+        });
+    </script>
+</body>
+</html>
